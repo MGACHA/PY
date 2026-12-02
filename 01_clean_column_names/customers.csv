@@ -1,0 +1,4 @@
+ Customer ID ,Order Total (£),createdAt,Email Address
+1001,25.50,2026-01-02 10:15:00,ada@example.com
+1002,49.99,2026-01-03 14:30:00,grace@example.com
+1003,12.75,2026-01-04 09:45:00,linus@example.com
