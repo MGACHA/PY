@@ -10,11 +10,6 @@ A festive, beginner-friendly Python script that prints an ASCII Christmas tree a
 
 The tree uses a fixed random seed, so its ornament pattern stays the same each time the script runs. The countdown changes based on the current date.
 
-## Requirements
-
-- Python 3
-- No third-party packages
-
 ## Run the script
 
 From this directory, run:
