@@ -1,6 +1,6 @@
 # Python Year in Numbers with Bank Holidays
 
-A beginner-friendly Python script that compares the current year and the next two years in one table: days, weeks, how often each weekday appears, and the UK (England) and Polish public holidays and working days.
+Python script that compares the current year and the next two years in one table: days, weeks, how often each weekday appears, and the UK (England) and Polish public holidays and working days.
 
 ## Requirements
 
