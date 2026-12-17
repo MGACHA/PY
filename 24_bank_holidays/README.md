@@ -1,6 +1,6 @@
 # Python Bank Holidays: UK and Poland
 
-A short, beginner-friendly Python script that prints all public holidays for England and Poland in 2027, with a total for each country.
+Python script that prints all public holidays for England and Poland in 2027, with a total for each country.
 
 ## Requirements
 
